@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;;
+    box-sizing: border-box;
+}
+ :root{
+      --card-width: 380px;
+      --card-radius: 14px;
+      --glass-bg: rgba(28, 28, 28, 0.6);
+      --accent: #d4444f;
+      --text-light: #f7f7f7;
+      --muted: rgba(255,255,255,0.85);
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background-color:#22363a;
+    }
+
+    /* ********************Login********* */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    min-height: 100vh;
+    background-image: url(../Images/Background/l5.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+  
+    
+}
+
+.blur-card{
+   width: 420px;
+    padding: 40px;
+    border-radius: 18px;
+
+    background: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+}
+
+  .input-icon{
+            position: absolute;
+            top: 50%;
+            right: 15px;
+            transform: translateY(-50%);
+            color: white;
+            font-size: 18px;
+        }
+
+        .form-control{
+            padding-right: 45px;
+        }
+
+/* ******************************Register Style Start*************************** */
+
+
+
+
+
+    .page-bg{
+      position:fixed;
+      inset:0;
+      background-image: url('background.jpg'); 
+      background-size: cover;
+      background-position: center;
+      filter: saturate(.9) brightness(.95);
+      z-index:0;
+    }
+
+    .bg-overlay {
+      position:fixed;
+      inset:0;
+      background: linear-gradient(180deg, rgba(10,20,22,0.45), rgba(10,20,22,0.45));
+      z-index:1;
+    }
+
+    .center-wrap{
+      position:relative;
+      z-index:2;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding: 2rem;
+      box-sizing:border-box;
+    }
+
+    .register-card{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+      width: min(92vw, var(--card-width));
+      background: linear-gradient(180deg, rgba(249, 245, 245, 0.1), rgba(177, 169, 169, 0.1));
+      /*     background:rgb(255, 255, 255,0.1); */
+      border-radius: var(--card-radius);
+      box-shadow: 0 10px 30px rgba(19, 18, 18, 0.45);
+      padding: 28px 22px;
+      color: var(--text-light);
+      backdrop-filter: blur(6px) saturate(1.05);
+      border: 1px solid rgba(255, 255, 255, 0.954);
+    }
+
+    .register-title{
+      text-align:center;
+      font-weight:800;
+      letter-spacing:1px;
+      margin-bottom: 18px;
+      font-size: clamp(1.25rem, 3.5vw, 1.9rem);
+    }
+
+    label{
+      display:block;
+      margin: 12px 0 6px;
+      font-weight:700;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .form-control {
+      width:100%;
+      padding: 10px 12px;
+      border-radius:10px;
+      border: none;
+      outline: none;
+      box-shadow: inset 0 1px 0 rgba(246, 243, 243, 0.03);
+      font-size: 0.95rem;
+      color: #222;
+    }
+
+    .form-control::placeholder { color: #8b8b8b; }
+
+    .btn-create{
+      display:block;
+      margin: 18px auto 0;
+      width: 100%;
+      max-width: 220px;
+      padding: 12px 18px;
+      border-radius: 10px;
+      border: none;
+      background: var(--accent);
+      color: white;
+      font-weight:700;
+      font-size: 1.05rem;
+      box-shadow: 0 6px 18px rgba(212,68,79,0.24);
+    }
+
+    .form-control:focus {
+      outline: 3px solid rgba(212,68,79,0.16);
+      box-shadow: 0 0 0 4px rgba(212,68,79,0.06);
+    }
+    .input-wrapper{
+            position: relative;
+            margin-bottom: 16px;
+        }
+
+        .input-wrapper .form-control{
+            padding-right: 45px;
+        }
+
+        .input-wrapper i{
+            position: absolute;
+            top: 50%;
+            right: 15px;
+            transform: translateY(-50%);
+            color: #555;
+            font-size: 16px;
+            pointer-events: none;
+        }
+
+   @media (min-width: 992px) {
+    .register-card {
+        width: 520px !important;       
+        padding: 50px 40px !important;
+    }
+}
+
+
+
+  
